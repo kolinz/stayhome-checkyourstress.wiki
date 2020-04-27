@@ -67,3 +67,5 @@ https://www.ibm.com/cloud/free
           - change: src attribute specifies the public URL of the QR Code image
   1. Click deploy on Node-RED
   1. Go to https://portalsite's-node-red-URL/ui/
+
+![poralsite](https://github.com/kolinz/stayhome-checkyourstress/blob/master/docs/portal-site.png)

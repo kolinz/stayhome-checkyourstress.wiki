@@ -55,4 +55,15 @@ https://www.ibm.com/cloud/free
   1. Click deploy on Node-RED
 
 # Deploy Portal Site
-Node-RED Running on IBM Cloud
+![poralsite's node-red-flow](https://github.com/kolinz/stayhome-checkyourstress/blob/master/docs/node-red-flow-portalsite.png)
+- Upload the QR code to object storage and issue a public URL
+- Node-RED Running on IBM Cloud: It uses Node-RED which is different from chatbot's Node-RED.
+  1. add node below
+      - [node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard)
+      - [node-red-contrib-web-worldmap](https://flows.nodered.org/node/node-red-contrib-web-worldmap)
+  1. Edit settings below on Node-RED
+      - name of node
+        - template (Bot List UI)
+          - change: src attribute specifies the public URL of the QR Code image
+  1. Click deploy on Node-RED
+  1. Go to https://portalsite's-node-red-URL/ui/

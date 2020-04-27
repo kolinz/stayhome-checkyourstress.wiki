@@ -61,6 +61,7 @@ https://www.ibm.com/cloud/free
   1. add node below
       - [node-red-dashboard](https://flows.nodered.org/node/node-red-dashboard)
       - [node-red-contrib-web-worldmap](https://flows.nodered.org/node/node-red-contrib-web-worldmap)
+  1. Import [flows.json](https://github.com/kolinz/stayhome-checkyourstress/blob/master/nodered-flows/portalsite/flows.json) for Portal Site to Node-RED
   1. Edit settings below on Node-RED
       - name of node
         - template (Bot List UI)
